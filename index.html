@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light">
+<title>Luxembourg and a sunny week, March 2027</title>
+<base target="_blank">
+<style>
+:root{
+  --paper:#f3e9d2; --paper2:#e8dcbf; --ink:#12294d; --red:#b2341c; --teal:#1b6770; --ochre:#e9a93a;
+  --display:"Futura","Avenir Next","Century Gothic","Trebuchet MS",Verdana,sans-serif;
+  --body:"Iowan Old Style","Charter","Palatino Linotype",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.55 var(--body);overflow-wrap:break-word}
+a{color:var(--teal);text-underline-offset:.18em}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--paper);padding:12px 16px;z-index:10}
+.skip:focus{left:0}
+.wrap{max-width:62rem;margin:0 auto;padding:0 18px}
+
+/* poster hero */
+.hero{background:var(--ink);color:var(--paper);position:relative;overflow:hidden;padding:30px 0 0}
+.hero .wrap{position:relative;z-index:1;padding-bottom:30px}
+.hero h1{font:800 clamp(1.7rem,10vw,5.6rem)/.92 var(--display);overflow-wrap:normal;text-transform:uppercase;letter-spacing:.02em;margin:0 0 .18em}
+.hero h1 span{display:block;color:var(--ochre)}
+.hero .dates{font:700 clamp(.95rem,4vw,1.35rem)/1.2 var(--display);letter-spacing:.14em;text-transform:uppercase;margin:0}
+.stamp{display:inline-block;margin:22px 0 0;border:2px solid var(--paper);padding:8px 12px;font:700 .8rem/1.3 var(--display);letter-spacing:.1em;text-transform:uppercase}
+.stamp b{color:var(--ochre);font-weight:800}
+.art{display:block;width:100%;height:clamp(120px,24vw,230px);margin-top:-6px}
+nav.jump{background:var(--paper2);border-bottom:2px solid var(--ink)}
+nav.jump ul{list-style:none;margin:0 auto;padding:6px 10px;max-width:62rem;display:flex;flex-wrap:wrap;gap:0 4px}
+nav.jump a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;font:700 .8rem var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+nav.jump a:hover{text-decoration:underline}
+
+section{padding:42px 0 6px}
+h2{font:800 clamp(1.5rem,6.2vw,2.3rem)/1.05 var(--display);text-transform:uppercase;letter-spacing:.03em;margin:0 0 .5em;scroll-margin-top:12px}
+h2::after{content:"";display:block;height:6px;width:64px;background:var(--red);margin-top:10px}
+h3{font:800 1.1rem/1.2 var(--display);letter-spacing:.04em;text-transform:uppercase;margin:1.4em 0 .4em}
+p{margin:.5em 0}
+ul.plain{margin:.3em 0;padding-left:1.15em}
+ul.plain li{margin:.3em 0}
+.lede{font-size:1.15rem}
+
+.tbc{display:inline-block;vertical-align:.08em;margin-left:.35em;padding:0 .45em;border:1.5px solid var(--red);color:var(--red);font:700 .66rem/1.5 var(--display);letter-spacing:.09em;text-transform:uppercase;white-space:nowrap;border-radius:3px}
+
+/* at a glance: ticket strip */
+ol.glance{list-style:none;margin:0;padding:0;display:grid;gap:0;border:2px solid var(--ink)}
+ol.glance li{display:grid;grid-template-columns:5.6rem 1fr;border-top:2px dashed var(--ink)}
+ol.glance li:first-child{border-top:0}
+ol.glance .d{background:var(--ink);color:var(--paper);padding:10px 8px;font:800 1rem/1.15 var(--display);text-transform:uppercase;letter-spacing:.04em}
+ol.glance .d small{display:block;color:var(--ochre);font-size:.72rem;letter-spacing:.1em}
+ol.glance .t{padding:10px 14px;display:flex;flex-direction:column;justify-content:center}
+ol.glance .t b{font-family:var(--display);text-transform:uppercase;letter-spacing:.04em}
+ol.glance li.vac .d{background:var(--teal)}
+ol.glance li.free .d{background:var(--red)}
+
+/* stay */
+.panel{background:#fbf5e6;border:2px solid var(--ink);padding:18px 18px 14px}
+.twocol{display:grid;gap:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;background:var(--ink);color:var(--paper);font:800 .9rem var(--display);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border:2px solid var(--ink);cursor:pointer;border-radius:0}
+.btn:hover{background:var(--teal);border-color:var(--teal)}
+.btn.alt{background:transparent;color:var(--ink)}
+.btn.alt:hover{background:var(--paper2);color:var(--ink);border-color:var(--ink)}
+.btn[disabled]{opacity:.6;cursor:wait}
+
+/* days */
+.day{display:grid;grid-template-columns:1fr;border:2px solid var(--ink);background:#fbf5e6;margin:0 0 18px}
+.day .stub{background:var(--ink);color:var(--paper);padding:10px 16px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.day .stub .n{font:800 2.2rem/1 var(--display)}
+.day .stub .w{font:800 .95rem var(--display);text-transform:uppercase;letter-spacing:.12em}
+.who{margin-left:auto;background:var(--ochre);color:var(--ink);font:800 .72rem/1.3 var(--display);text-transform:uppercase;letter-spacing:.09em;padding:3px 9px;border-radius:30px}
+.who.b{background:var(--paper);}
+.day .body{padding:12px 16px 8px;border-top:2px dashed var(--ink)}
+.day h3{margin:.1em 0 .3em;font-size:1.25rem}
+.opts{margin:.5em 0 .6em;padding:0;list-style:none;display:grid;gap:8px}
+.opts li{border:1.5px solid var(--ink);padding:8px 12px;background:var(--paper)}
+.opts li b{font-family:var(--display);text-transform:uppercase;letter-spacing:.04em}
+.note{background:var(--paper2);padding:10px 14px;margin:14px 0}
+
+/* paris */
+.grid2{display:grid;gap:16px}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border-bottom:1.5px solid var(--ink);padding:7px 8px 7px 0;text-align:left;vertical-align:top}
+th{font:800 .72rem var(--display);text-transform:uppercase;letter-spacing:.08em}
+td.num,th.num{text-align:right;padding-right:6px;white-space:nowrap}
+.scroll{overflow-x:auto}
+
+/* vacation cards */
+.cards{display:grid;gap:18px;margin-top:10px}
+.card{border:2px solid var(--ink);background:#fbf5e6;display:flex;flex-direction:column}
+.card header{padding:12px 16px;color:var(--paper);background:var(--ink)}
+.card:nth-child(5n+2) header{background:var(--teal)}
+.card:nth-child(5n+3) header{background:var(--red)}
+.card:nth-child(5n+4) header{background:#2a3d73}
+.card:nth-child(5n+5) header{background:#7a4a14}
+.card header h3{margin:0;color:var(--paper);font-size:1.35rem}
+.card header small{font:700 .72rem var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--ochre)}
+.card.alt header small{color:var(--paper)}
+.card dl{margin:0;padding:10px 16px 12px}
+.card dt{font:800 .72rem var(--display);letter-spacing:.1em;text-transform:uppercase;margin-top:.7em}
+.card dd{margin:.1em 0 0}
+.altlabel{font:800 1rem var(--display);text-transform:uppercase;letter-spacing:.1em;margin:30px 0 0}
+
+.flight{border:2px dashed var(--ink);padding:26px 18px;text-align:center;font:800 1.5rem var(--display);letter-spacing:.1em;text-transform:uppercase;background:var(--paper2)}
+.flight small{display:block;font:400 1rem var(--body);letter-spacing:0;text-transform:none;margin-top:6px}
+
+/* questionnaire */
+form{margin-top:10px}
+fieldset{border:2px solid var(--ink);background:#fbf5e6;margin:0 0 18px;padding:12px 16px 14px;min-width:0}
+legend{font:800 1.05rem/1.2 var(--display);text-transform:uppercase;letter-spacing:.05em;padding:0 8px;max-width:100%}
+.q{margin:14px 0 4px;border:0;padding:0;min-width:0}
+.q > legend,.q > label.ql{display:block;font:700 1rem/1.35 var(--body);text-transform:none;letter-spacing:0;padding:0;margin-bottom:6px}
+.hint{font-size:.9rem;opacity:.85;margin:0 0 6px}
+.opt{display:flex;align-items:center;gap:12px;min-height:44px;padding:6px 10px;margin:4px 0;border:1.5px solid var(--ink);background:var(--paper);cursor:pointer;line-height:1.3}
+.opt input{width:22px;height:22px;flex:none;margin:0;accent-color:var(--teal)}
+.opt:has(input:checked){background:var(--ink);color:var(--paper)}
+.opt:has(input:checked) input{accent-color:var(--ochre)}
+.opt:has(input:focus-visible){outline:3px solid var(--red);outline-offset:2px}
+.opt:has(input:disabled){opacity:.5;cursor:not-allowed}
+input[type=text],textarea{width:100%;min-height:48px;padding:10px 12px;font:inherit;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:0}
+textarea{min-height:130px;resize:vertical}
+.scale{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.scale .opt{justify-content:center;padding:6px 0;margin:0;font:800 1.05rem var(--display)}
+.scale .opt input{position:absolute;opacity:0;width:1px;height:1px}
+.ends{display:flex;justify-content:space-between;gap:10px;font-size:.85rem;margin-top:3px}
+.err{color:var(--red);font-weight:700;margin:8px 0}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.result{border:2px solid var(--ink);background:#fbf5e6;padding:16px;margin-top:18px}
+.result h3{margin-top:0}
+.result pre{white-space:pre-wrap;word-break:break-word;background:#fff;border:2px solid var(--ink);padding:12px;font:.92rem/1.5 ui-monospace,Menlo,Consolas,monospace;margin:10px 0;max-height:26rem;overflow:auto}
+.ok{background:var(--teal);color:#fff;padding:14px 16px;font-weight:700;margin-top:18px}
+.status{min-height:1.5em;margin:6px 0;font-weight:700}
+
+footer{margin-top:50px;background:var(--ink);color:var(--paper);padding:22px 0 30px;font-size:.95rem}
+footer .wrap{display:flex;flex-direction:column;gap:4px}
+noscript p{background:var(--ochre);padding:14px;margin:0}
+
+@media (min-width:640px){
+  .twocol,.grid2{grid-template-columns:1fr 1fr}
+  .day{grid-template-columns:8.5rem 1fr}
+  .day .stub{flex-direction:column;align-items:flex-start;gap:2px;padding:14px}
+  .day .stub .n{font-size:3.2rem}
+  .who{margin:8px 0 0;align-self:flex-start}
+  .day .body{border-top:0;border-left:2px dashed var(--ink);padding:14px 20px 10px}
+  ol.glance li{grid-template-columns:9.5rem 1fr}
+  .cards{grid-template-columns:1fr 1fr}
+}
+@media (min-width:980px){
+  .cards{grid-template-columns:repeat(3,1fr)}
+  .hero{padding-top:44px}
+}
+@media (max-width:359px){
+  body{font-size:1rem}
+  .wrap{padding:0 14px}
+  .scale .opt{font-size:.95rem}
+  ol.glance li{grid-template-columns:4.6rem 1fr}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#glance" target="_self">Skip to the plan</a>
+
+<header class="hero">
+  <div class="wrap">
+    <h1 id="h-title">Luxembourg<span>Paris and beyond</span></h1>
+    <p class="dates" id="h-dates"></p>
+    <p class="stamp" id="h-stamp"></p>
+  </div>
+  <svg class="art" viewBox="0 0 400 130" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+    <circle cx="298" cy="46" r="44" fill="#e9a93a"/>
+    <circle cx="298" cy="46" r="30" fill="none" stroke="#12294d" stroke-width="2" opacity=".35"/>
+    <path d="M0 96 Q50 58 112 84 T236 78 T400 92 V130 H0Z" fill="#1b6770"/>
+    <path d="M0 112 L0 98 L22 98 L22 86 L34 86 L34 98 L58 98 L58 74 L66 66 L74 74 L74 98 L104 98 L104 90 L132 90 L132 98 L160 98 L160 80 L184 80 L184 98 L214 98 L214 88 L222 80 L230 88 L230 98 L262 98 L262 84 L288 84 L288 98 L322 98 L322 76 L332 76 L332 98 L360 98 L360 90 L400 90 V130 H0Z" fill="#b2341c"/>
+    <rect x="0" y="112" width="400" height="18" fill="#f3e9d2"/>
+    <path d="M0 118 H400" stroke="#12294d" stroke-width="2"/>
+    <path d="M0 126 H400" stroke="#12294d" stroke-width="2"/>
+    <path d="M6 116 V128 M26 116 V128 M46 116 V128 M66 116 V128 M86 116 V128 M106 116 V128 M126 116 V128 M146 116 V128 M166 116 V128 M186 116 V128 M206 116 V128 M226 116 V128 M246 116 V128 M266 116 V128 M286 116 V128 M306 116 V128 M326 116 V128 M346 116 V128 M366 116 V128 M386 116 V128" stroke="#12294d" stroke-width="3"/>
+  </svg>
+</header>
+
+<nav class="jump" aria-label="Sections"><ul id="jump"></ul></nav>
+
+<main id="main">
+<noscript><p>This page needs JavaScript on to show the plan and the questionnaire.</p></noscript>
+<div id="app"></div>
+</main>
+
+<footer><div class="wrap"><span id="f-status"></span><span id="f-updated"></span></div></footer>
+
+<script type="application/json" id="trip">{
+ "meta": {
+  "title": "Luxembourg, Paris and beyond",
+  "dates": "Fri 12 to Wed 24 March 2027",
+  "updated": "11 Dec 2026",
+  "status": "Draft plan, nothing booked yet.",
+  "tbcNote": "A red \"to confirm\" tag marks anything the research could not confirm yet."
+ },
+ "glance": [
+  {
+   "date": "Fri 12 Mar",
+   "title": "Leave Salt Lake City",
+   "text": "Delta to Amsterdam leaves Salt Lake City at 3:10 PM (see Flights). Who flies with Kevin is still open; see the questionnaire."
+  },
+  {
+   "date": "Sat 13 Mar",
+   "title": "Land in Luxembourg",
+   "text": "Land in Luxembourg about 2:15 PM. Settle in at the apartment."
+  },
+  {
+   "date": "Sun 14 Mar",
+   "title": "Rest day",
+   "text": "Easy recovery day for everyone."
+  },
+  {
+   "date": "Mon 15 to Thu 18 Mar",
+   "title": "Kevin works days",
+   "text": "Kevin works days at his office in Kirchberg. The others explore.",
+   "span": true
+  },
+  {
+   "date": "Fri 19 Mar",
+   "title": "Free day for everyone",
+   "text": "Paris is an option.",
+   "kind": "free"
+  },
+  {
+   "date": "Sat 20 Mar",
+   "title": "Fly to the vacation city",
+   "text": "City still to be chosen (see the options below).",
+   "kind": "vac"
+  },
+  {
+   "date": "Sat 20 to Wed 24 Mar",
+   "title": "Vacation",
+   "text": "Four nights away together.",
+   "kind": "vac",
+   "span": true
+  },
+  {
+   "date": "Wed 24 Mar",
+   "title": "Fly home",
+   "text": "Back to Salt Lake City.",
+   "kind": "vac"
+  }
+ ],
+ "stay": {
+  "name": "The penthouse near the main station",
+  "link": "https://www.airbnb.com/rooms/838876540103069996",
+  "linkText": "See the Airbnb listing",
+  "intro": "A duplex penthouse in the station district of Luxembourg City. The street address is only shown after booking.",
+  "facts": [
+   "Two bedrooms, each with a queen bed and its own bathroom (ensuite).",
+   "There is a lift, plus one spiral staircase between the 5th and 6th floors.",
+   "The main station is a 10 minute walk (about 700 m) and it is flat, about 5 m of climb.",
+   "Trams, buses and second-class trains in Luxembourg are free. The T1 tram to the old town (Hamilius) takes 5 minutes, and the tram to Kirchberg takes about 24 minutes.",
+   "Walking to the old town takes about 24 minutes with 23 m of climb, so the tram is the easy way.",
+   "Check in after 2 PM, check out before 11 AM, self check-in with a lockbox. Maximum 4 guests."
+  ],
+  "cancelTitle": "Cancellation dates",
+  "cancel": [
+   "Stay from Sun 14 Mar: full refund before 2:00 PM on 28 Feb; half of every night back before 2:00 PM on 7 Mar; after that, non-refundable.",
+   "Stay from Sat 13 Mar: free cancellation shows as before 27 Feb, one day earlier. The half-refund date for this stay is {tbc}"
+  ],
+  "heads": "Reviewers love the apartment and the host. The recurring complaint is street noise at night in the station district; windows will likely be shut in March.",
+  "tbc": [
+   "Final stay dates (13 to 19 or 13 to 20 Mar) {tbc}",
+   "Whether tax is added at checkout {tbc}",
+   "Which floor each bedroom is on {tbc}"
+  ]
+ },
+ "days": [
+  {
+   "num": "13",
+   "dow": "Sat",
+   "who": "Everyone",
+   "title": "Arrive and settle",
+   "items": [
+    "Land in the afternoon. Tram line 1 runs from the airport (free; first tram 05:03, last 00:06), or take a taxi to the apartment. Stop names {tbc}",
+    "Short level walk around the station district and an early dinner nearby. Athena (Greek) is one idea; distance {tbc}",
+    "Early night. The city film festival is in its last weekend (4 to 14 Mar) if anyone wants a cinema evening."
+   ],
+   "hills": "None"
+  },
+  {
+   "num": "14",
+   "dow": "Sun",
+   "who": "Everyone",
+   "title": "Easy recovery day",
+   "items": [
+    "Late start. Free tram to Kirchberg: Mudam, the modern art museum (Sun 10:00 to 18:00 on the December listing; adult EUR 10.00; 2027 hours {tbc}), then Park Draei Eechelen.",
+    "Funicular down to Pfaffenthal and the panoramic lift up to the old town. Both are free.",
+    "Dinner at Bazaar, open every day, Place Guillaume II.",
+    "This is also Kevin's chance to see where his office is."
+   ],
+   "hills": "None (tram, funicular, lift)"
+  },
+  {
+   "num": "15",
+   "dow": "Mon",
+   "who": "Britt and friends",
+   "title": "Rampart walk and Bock Casemates",
+   "items": [
+    "Corniche promenade, then the Bock Casemates in the first slot after 10:45 (low season: last entry 14:45; staircase inside). 2027 season dates {tbc}",
+    "Grund lift down, lunch in the Grund, lift back up. If that lift is out, use the Pfaffenthal lift.",
+    "Optional morning add-on: the American Cemetery (open 09:00, bus 411). Museums are shut on Mondays.",
+    "Dinner: Brasserie Guillaume (open 07:30 to 01:00).",
+    "Paris fallback day: if Wed 17 falls through (strike, or a sold-out Louvre slot), swap Paris Day 1 in here. The casemates then move to Thu 18 or are dropped."
+   ],
+   "hills": "Stairs inside the casemates only"
+  },
+  {
+   "num": "16",
+   "dow": "Tue",
+   "who": "Britt and friends",
+   "title": "Day trip to Trier",
+   "items": [
+    "Train about 50 minutes (free in Luxembourg; the part across the border needs a cross-border ticket, bought on the day in the CFL go app).",
+    "Porta Nigra (March 9:00 to 17:00, EUR 6.00; check hours the week before {tbc}), Hauptmarkt, cathedral area and the Roman baths.",
+    "Back by early evening (trains run until about 23:33). Dinner at Athena or Am Tiirmschen (Luxembourgish) after a day of walking.",
+    "No Louvre today: it is closed on Tuesdays."
+   ],
+   "hills": "Level old town (the researcher's reading)"
+  },
+  {
+   "num": "17",
+   "dow": "Wed",
+   "who": "Britt and friends",
+   "title": "Paris Day 1: Louvre and central Paris",
+   "items": [
+    "Direct TGV from Luxembourg station to Paris, about 2h10 to 2h30. See the Paris section below for trains and tickets.",
+    "The Louvre is open until 21:00 on Wednesdays, but the last direct train home is about 19:40, so plan to leave in time.",
+    "Back late in the evening."
+   ],
+   "hills": "See the Paris section"
+  },
+  {
+   "num": "18",
+   "dow": "Thu",
+   "who": "Britt and friends",
+   "title": "Light day, then dinner for four",
+   "items": [
+    "Kevin joins from about 17:00. Late morning: Pétrusse Casemates (flat entrance at Place de la Constitution, 45 minutes, EUR 12.60, last entry 14:45; or a EUR 24 guided tour). 2027 dates {tbc}",
+    "Then the old-town museums: MNAHA (free permanent exhibits, open until 20:00; Thursday 17:30 to 20:00 is free) and the Lëtzebuerg City Museum (open until 20:00; Thursday 18:00 to 20:00 free).",
+    "Alternative day trip: Metz. The Centre Pompidou-Metz is open on Thursdays (closed Tuesdays).",
+    "Dinner for four with Kevin at Mosconi in the Grund, a Michelin-starred restaurant (Thursday is a service day; closed Sun and Mon). Take the Grund lift (open to 02:00). Book a table for 4 as soon as the dates are fixed."
+   ],
+   "hills": "Stairs in the casemates; museums level or with lifts"
+  },
+  {
+   "num": "19",
+   "dow": "Fri",
+   "who": "Everyone",
+   "title": "Free day: pick one",
+   "items": [
+    "Decide by 1 Mar, once Paris Day 1 is booked. Last dinner together: Am Tiirmschen or Bazaar."
+   ],
+   "options": [
+    {
+     "t": "Paris Day 2 (optional)",
+     "d": "Eiffel Tower and a Seine cruise. Could be a night in Paris and a flight out of Paris on Sat 20 {tbc}. The last direct train home is about 19:40, so a day trip misses the Tower lit after dark; one night in Paris fixes that."
+    },
+    {
+     "t": "Moselle",
+     "d": "By rental car or bus: Remich, the Schengen museum, Caves St Martin (season starts \"mid-March\", book ahead), Bernard-Massard (arrange a visit ahead). Rental car price {tbc}"
+    },
+    {
+     "t": "Clervaux by train",
+     "d": "The Family of Man photo museum is open Fri 12:00 to 18:00. 55 minutes each way; a short climb up the castle hill to the museum (the researcher's reading)."
+    },
+    {
+     "t": "City day with the LuxembourgPass",
+     "d": "Pétrusse Casemates, Mudam and the City Museum on one pass. Villa Vauban is free from 18:00 on Fridays. Pass price {tbc}"
+    }
+   ],
+   "hills": "Depends on the choice"
+  }
+ ],
+ "dayNotes": [
+  "Rain plan: indoors are the City Museum, MNAHA, Mudam, Villa Vauban, the casemates (underground), the cathedral, and the Trier and Metz museums. The lifts are covered, but the Corniche, Grund streets and the valley walk are open air.",
+  "Not available: Grand Ducal Palace tours (summer only). You can still see the outside.",
+  "No Luxembourg public holiday falls between 13 and 19 Mar 2027."
+ ],
+ "paris": {
+  "trains": [
+   "Direct TGV INOUI from Luxembourg station to Paris Gare de l'Est: about 2h10 to 2h30.",
+   "The last useful direct train back is about 19:40 from Paris Est (arrives about 21:53). A 17:40 return (arrives about 19:53) is the comfortable one.",
+   "SNCF says tickets for TGV INOUI travel from 7 Jan to 2 Jul 2027 went on sale on 12 Nov 2026. Buy on sncf-connect.com or in the SNCF Connect or CFL apps. Luxembourg on those dates specifically {tbc}",
+   "Seat reservation is compulsory and part of the ticket price. A SEMI FLEX fare allows a free exchange or refund until 7 days before.",
+   "Typical weekday pattern today (not the 2027 timetable {tbc}): out at 06:39, 10:08, 14:10, 16:10 or 18:46; back at 07:28, 08:14, 10:40, 13:39, 17:40 or 19:40.",
+   "Fare for the 2027 dates {tbc}"
+  ],
+  "louvre": [
+   "Closed on Tuesdays. Open Mon, Thu, Sat, Sun 9:00 to 18:00; Wed and Fri 9:00 to 21:00. Last entry one hour before closing.",
+   "EUR 32 per adult from outside the EU/EEA (EUR 96 for three). Free under 18. Audio guide EUR 6.",
+   "A time slot is strongly recommended, not strictly required. Tickets are in each visitor's name.",
+   "Slots reportedly open about 3 months ahead, so around 15 to 19 Dec 2026 (third-party report, official booking window {tbc})."
+  ],
+  "eiffelPrices": {
+   "head": [
+    "Ticket (2027 prices, from 11 Jan 2027)",
+    "Adult",
+    "Youth 12-24",
+    "Child 4-11"
+   ],
+   "rows": [
+    [
+     "Second floor by lift",
+     "EUR 24.10",
+     "EUR 12.10",
+     "EUR 6.20"
+    ],
+    [
+     "Second floor by stairs",
+     "EUR 15.20",
+     "EUR 7.60",
+     "EUR 4.00"
+    ],
+    [
+     "Summit by two lifts",
+     "EUR 37.70",
+     "EUR 18.90",
+     "EUR 9.40"
+    ],
+    [
+     "Summit, stairs to 2nd floor then lift",
+     "EUR 28.80",
+     "EUR 14.40",
+     "EUR 7.20"
+    ]
+   ]
+  },
+  "eiffel": [
+   "Lift tickets go on sale 90 days ahead: Wed 17 Mar opens Thu 17 Dec 2026, and Fri 19 Mar opens Sat 19 Dec 2026. Stair tickets open 60 days ahead. The time of day a date opens {tbc}",
+   "Tickets are personal: bring valid ID for each person and show the e-ticket as a PDF at full screen brightness. Allow 15 to 20 minutes for security.",
+   "For Britt, use lift tickets. The official page says the summit and the stairways are not suitable for people with limited mobility.",
+   "The summit is closed 4 Jan to 5 Feb 2027, which ends before the trip. March opening hours {tbc}",
+   "Queues are lighter 9 to 11 am and 8 to 10:30 pm."
+  ],
+  "cruise": [
+   "Seine cruise, about 1 hour. Bateaux Parisiens leaves from the foot of the Tower: EUR 18 online, EUR 20 regular. March schedule {tbc}"
+  ]
+ },
+ "options": [
+  {
+   "name": "Seville",
+   "kind": "top",
+   "why": "The start of Holy Week is the show: brotherhood processions with bands and incense, in warm sunshine.",
+   "weather": "March average high 21.9 C (71 F), low 9.2 C (49 F), about 4 rain days.",
+   "hills": "Flat. Crowds are the main walking issue, not slopes.",
+   "holy": "Processions run Palm Sunday 21 Mar to Holy Wednesday 24 Mar. One tour operator says the Cathedral closes Tue 23 Mar {tbc}. Hotels and Alcazar tickets need booking early.",
+   "watch": "Only 2 nonstops a week from Luxembourg (winter figures); days for 20 and 24 Mar {tbc}. Prices are high."
+  },
+  {
+   "name": "Valencia",
+   "kind": "top",
+   "why": "Warm and sunny with a beach, a big old town, paella and the City of Arts and Sciences. The Fallas festival ends the day before you arrive, so rates return to normal.",
+   "weather": "March average high 19.4 C (67 F), low 9.9 C (50 F), about 4 rain days.",
+   "hills": "Practically flat, the best fit for Britt.",
+   "holy": "Fallas ended 19 Mar. Holy Week events in Valencia {tbc}",
+   "watch": "Only 2 nonstops a week from Luxembourg; days {tbc}. Connect through Barcelona or Madrid if not."
+  },
+  {
+   "name": "Barcelona",
+   "kind": "top",
+   "why": "Gaudi, the Gothic Quarter, tapas, beaches and markets. The choice that just works: 11 nonstops a week.",
+   "weather": "March average high 17.4 C (63 F), low 10.9 C (52 F), about 6 rain days.",
+   "hills": "Moderate. Park Guell and Montjuic are real climbs, so take a taxi. The Gothic Quarter and waterfront are mostly level.",
+   "holy": "Holy Week 21 to 29 Mar is very high season: book the Sagrada Familia and other attractions early.",
+   "watch": "None beyond booking early."
+  },
+  {
+   "name": "Amsterdam with Keukenhof",
+   "kind": "top",
+   "why": "Canals, the Rijksmuseum, the Van Gogh Museum, the Anne Frank House, and Keukenhof opens 18 Mar.",
+   "weather": "March average high 10.1 C (50 F), low 2.8 C (37 F), about 10 rain days. Cool and wet.",
+   "hills": "Flat, no concerns for Britt.",
+   "holy": "Easter weekend is 26 to 29 Mar, after you fly home. Tulip fields peak mid-April to early May, so late March means the early flowers (crocuses, daffodils, hyacinths).",
+   "watch": "Simplest flight home: Delta flies Amsterdam to Salt Lake City nonstop. Book Keukenhof and Anne Frank House time slots ahead."
+  },
+  {
+   "name": "Budapest",
+   "kind": "top",
+   "why": "Thermal baths feel best in cool weather, plus Parliament, the Danube, ruin bars and good value.",
+   "weather": "March average high 11.3 C (52 F), low 2.3 C (36 F), about 6 rain days.",
+   "hills": "Pest is flat; Buda has the hill. The castle funicular takes a couple of minutes, so use it or a bus.",
+   "holy": "Quiet before the Easter long weekend (26 to 29 Mar) and the school break from 25 Mar.",
+   "watch": "3 nonstops a week from Luxembourg; days {tbc}."
+  },
+  {
+   "name": "Lisbon (with Sintra)",
+   "kind": "alt",
+   "why": "Mild weather, trams, pastel de nata, fado, river views and the Sintra palaces. The most flexible nonstops: 19 a week.",
+   "weather": "March average high 18.9 C (66 F), low 11.0 C (52 F), about 8 rain days.",
+   "hills": "Hilly, the hilliest of the mainstream choices. Stay in Baixa or Chiado and use trams and taxis.",
+   "holy": "Low-key, parish-based. Portuguese school holidays start 22 Mar. Easter is after the trip.",
+   "watch": ""
+  },
+  {
+   "name": "Tenerife (beach)",
+   "kind": "alt",
+   "why": "Near-guaranteed sun and a resort week.",
+   "weather": "March average high 22.1 C (72 F), low 15.9 C (61 F) at Santa Cruz; the south coast is drier.",
+   "hills": "Mixed. Resort grounds: ask the hotel about slopes and shuttles {tbc}",
+   "holy": "Canary school break is 22 to 26 Mar. La Laguna has the island's best-known Holy Week; dates {tbc}",
+   "watch": "Long travel day for four nights (about 4h35 nonstop); weekly flights {tbc}."
+  }
+ ],
+ "flights": {
+  "title": "Flight options",
+  "text": "Fares are from Google Flights on 11 Dec 2026: one adult, economy, one way, in US dollars unless marked in euros. They will change. Nothing is booked, so hold off until the plan is set.",
+  "legs": [
+   {
+    "when": "Fri 12 Mar",
+    "title": "Salt Lake City to Luxembourg",
+    "rows": [
+     [
+      "Best option",
+      "Delta DL 56 nonstop, Salt Lake City 3:10 PM to Amsterdam 9:00 AM Sat. Then KLM KL 1711 to Luxembourg, landing 2:15 PM Sat. About $856."
+     ],
+     [
+      "Or via Paris",
+      "Delta DL 300 nonstop, Salt Lake City 3:55 PM to Paris CDG 10:00 AM Sat, about $894, then the train to Luxembourg (about 2h10 to 2h30 from Paris Est)."
+     ]
+    ]
+   },
+   {
+    "when": "Sat 20 Mar",
+    "title": "To the vacation city",
+    "rows": [
+     [
+      "From Luxembourg",
+      "Amsterdam: KLM nonstop, about EUR 150. Barcelona: nonstop from about EUR 57 (Ryanair). Budapest: via Zurich, about EUR 126. Seville and Valencia: no nonstop, 5 hours or more."
+     ],
+     [
+      "From Paris",
+      "Nonstops to Seville, Valencia, Barcelona, Budapest and Amsterdam, about EUR 26 to 102. The cheapest leave from Beauvais airport, about 1h30 outside Paris."
+     ]
+    ]
+   },
+   {
+    "when": "Wed 24 Mar",
+    "title": "Home to Salt Lake City",
+    "rows": [
+     [
+      "Amsterdam",
+      "Delta DL 57 nonstop, 9:30 AM, lands 12:57 PM. About $919."
+     ],
+     [
+      "Paris",
+      "Delta DL 301 nonstop, 10:10 AM, lands 2:04 PM. About $775."
+     ],
+     [
+      "Barcelona",
+      "Delta via Atlanta, 10:50 AM, lands about 8:00 PM. About $839."
+     ],
+     [
+      "Valencia or Budapest",
+      "One stop via Amsterdam or Paris, but it leaves about 6:00 AM. About $823 (Valencia) or $797 (Budapest)."
+     ],
+     [
+      "Seville",
+      "No same-day flight home with one stop: it's an overnight or two stops."
+     ]
+    ]
+   }
+  ]
+ },
+ "know": {
+  "transport": [
+   "Free transport in Luxembourg: all buses, all trams, and second class on all trains.",
+   "Not free: first class on trains, and any part of a trip outside Luxembourg (Trier and Metz need a cross-border ticket)."
+  ],
+  "entry": [
+   "Passport: valid at least 3 months after the day you leave the EU, and issued within the last 10 years. For a last Schengen day around Wed 24 Mar 2027, that means valid to about 24 Jun 2027.",
+   "ETIAS (the EU travel authorisation for US citizens) is not in force yet and has no start date. Check again in Feb 2027, and only apply on the official site if it starts.",
+   "The EU Entry/Exit System is live: at the border your passport details, a face image and fingerprints are recorded. You can pre-register in the Travel to Europe app within 72 hours before.",
+   "A stay of up to 90 days in any 180 days is allowed in the Schengen area."
+  ],
+  "holy": [
+   "Palm Sunday is 21 Mar 2027 and Easter Sunday is 28 Mar 2027.",
+   "The vacation covers Palm Sunday to Holy Wednesday (24 Mar). Good Friday (26 Mar) and Easter weekend start after you fly home."
+  ]
+ },
+ "q": {
+  "intro": "One person fills this in at a time. It takes about five minutes.",
+  "sections": [
+   {
+    "title": "About you",
+    "fields": [
+     {
+      "id": "name",
+      "type": "text",
+      "label": "Your first name",
+      "required": true
+     },
+     {
+      "id": "fly",
+      "type": "radio",
+      "label": "Flying with Kevin from Salt Lake City on Fri 12 Mar?",
+      "options": [
+       "Yes",
+       "Taking a different flight",
+       "Not sure"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Vacation, Sat 20 to Wed 24 Mar",
+    "fields": [
+     {
+      "id": "top",
+      "type": "checks",
+      "label": "Pick your top 2",
+      "max": 2,
+      "other": "Other",
+      "options": [
+       "Seville",
+       "Valencia",
+       "Barcelona",
+       "Amsterdam with tulips",
+       "Budapest",
+       "Lisbon",
+       "Tenerife beach"
+      ]
+     },
+     {
+      "id": "skip",
+      "type": "radio",
+      "label": "Pick one you would rather skip",
+      "options": [
+       "Seville",
+       "Valencia",
+       "Barcelona",
+       "Amsterdam with tulips",
+       "Budapest",
+       "Lisbon",
+       "Tenerife beach"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Vacation style",
+    "fields": [
+     {
+      "id": "s1",
+      "type": "scale",
+      "label": "Pace",
+      "lo": "Relaxed",
+      "hi": "Packed"
+     },
+     {
+      "id": "s2",
+      "type": "scale",
+      "label": "Setting",
+      "lo": "City",
+      "hi": "Beach and sun"
+     },
+     {
+      "id": "s3",
+      "type": "scale",
+      "label": "Museums and history",
+      "lo": "Not much",
+      "hi": "A lot"
+     },
+     {
+      "id": "s4",
+      "type": "scale",
+      "label": "Food, wine and nightlife",
+      "lo": "Not much",
+      "hi": "A lot"
+     }
+    ]
+   },
+   {
+    "title": "Paris",
+    "fields": [
+     {
+      "id": "pdays",
+      "type": "radio",
+      "label": "How many Paris days?",
+      "options": [
+       "0",
+       "1",
+       "2"
+      ]
+     },
+     {
+      "id": "pnight",
+      "type": "radio",
+      "label": "Stay overnight in Paris on Fri 19 and fly out from there?",
+      "options": [
+       "Yes",
+       "No",
+       "No preference"
+      ]
+     },
+     {
+      "id": "pmust",
+      "type": "checks",
+      "label": "Must-dos in Paris",
+      "options": [
+       "Louvre",
+       "Eiffel Tower summit",
+       "Seine cruise",
+       "Musée d'Orsay",
+       "Montmartre",
+       "Shopping",
+       "Versailles",
+       "Notre-Dame"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Luxembourg weekdays",
+    "fields": [
+     {
+      "id": "lux",
+      "type": "checks",
+      "label": "What sounds good, Mon 15 to Thu 18?",
+      "options": [
+       "Trier (Roman Germany)",
+       "The old town and casemates",
+       "Moselle wine tasting",
+       "Metz",
+       "Clervaux photo museum",
+       "Bastogne WWII museum",
+       "A spa day",
+       "Slow café days"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Pace and food",
+    "fields": [
+     {
+      "id": "walk",
+      "type": "radio",
+      "label": "Walking and stairs per day",
+      "options": [
+       "Light",
+       "Moderate",
+       "Lots"
+      ]
+     },
+     {
+      "id": "diet",
+      "type": "text",
+      "label": "Dietary needs"
+     },
+     {
+      "id": "star",
+      "type": "radio",
+      "label": "One special dinner, Michelin-starred?",
+      "options": [
+       "Yes",
+       "No",
+       "Maybe"
+      ]
+     },
+     {
+      "id": "dinner",
+      "type": "radio",
+      "label": "Dinner budget per person",
+      "options": [
+       "Under $40",
+       "$40 to $80",
+       "Over $80"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Where we sleep",
+    "fields": [
+     {
+      "id": "lodge",
+      "type": "radio",
+      "label": "OK sharing the 2-bedroom penthouse, each couple with its own bedroom and bathroom?",
+      "options": [
+       "Yes",
+       "Prefer a hotel",
+       "No preference"
+      ]
+     },
+     {
+      "id": "hotel",
+      "type": "radio",
+      "label": "Vacation hotel budget per couple per night",
+      "options": [
+       "Under $200",
+       "$200 to $350",
+       "Over $350"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Anything else",
+    "fields": [
+     {
+      "id": "more",
+      "type": "textarea",
+      "label": "Must-do, dealbreakers, anything else"
+     }
+    ]
+   }
+  ],
+  "send": "Send my answers",
+  "thanks": "Thanks, Kevin has your answers.",
+  "failTitle": "Could not send from here",
+  "failText": "Send this to Kevin by text or email.",
+  "next": "Fill in for the next person"
+ }
+}</script>
+
+<script>
+(function () {
+  "use strict";
+  var T = JSON.parse(document.getElementById("trip").textContent);
+  var app = document.getElementById("app");
+
+  function h(tag, attrs, kids) {
+    var e = document.createElement(tag), k;
+    for (k in (attrs || {})) {
+      if (k === "class") e.className = attrs[k];
+      else if (k === "text") e.textContent = attrs[k];
+      else if (attrs[k] !== false && attrs[k] != null) e.setAttribute(k, attrs[k] === true ? "" : attrs[k]);
+    }
+    (kids || []).forEach(function (c) { if (c != null) e.appendChild(typeof c === "string" ? document.createTextNode(c) : c); });
+    return e;
+  }
+  // text with an optional "{tbc}" marker turned into a small tag
+  function rich(s) {
+    var f = document.createDocumentFragment(), parts = String(s).split("{tbc}");
+    parts.forEach(function (p, i) {
+      if (p) f.appendChild(document.createTextNode(p));
+      if (i < parts.length - 1) f.appendChild(h("span", { class: "tbc", text: "to confirm" }));
+    });
+    return f;
+  }
+  function li(s) { var l = h("li"); l.appendChild(rich(s)); return l; }
+  function ul(arr, cls) { return h("ul", { class: cls || "plain" }, arr.map(li)); }
+  function sec(id, title) {
+    var s = h("section", { id: id, "aria-labelledby": id + "-h" }), w = h("div", { class: "wrap" });
+    w.appendChild(h("h2", { id: id + "-h", text: title }));
+    s.appendChild(w); app.appendChild(s);
+    return w;
+  }
+  function hasTbc(s) { return String(s).indexOf("{tbc}") > -1; }
+
+  var m = T.meta;
+  document.getElementById("h-title").firstChild.nodeValue = "Luxembourg";
+  document.querySelector("#h-title span").textContent = "Paris and beyond";
+  document.getElementById("h-dates").textContent = m.dates;
+  var st = document.getElementById("h-stamp");
+  st.appendChild(h("b", { text: m.status })); st.appendChild(document.createTextNode(" Last updated " + m.updated + "."));
+  document.getElementById("f-status").textContent = m.status + " " + m.tbcNote;
+  document.getElementById("f-updated").textContent = "Last updated " + m.updated + ".";
+
+  /* 1 glance */
+  var w = sec("glance", "The trip at a glance");
+  var ol = h("ol", { class: "glance" });
+  T.glance.forEach(function (g) {
+    var dt = g.date.split(" ");
+    var d = h("div", { class: "d", text: g.date });
+    ol.appendChild(h("li", { class: g.kind || "" }, [d, h("div", { class: "t" }, [h("b", { text: g.title }), h("span", { text: g.text })])]));
+  });
+  w.appendChild(ol);
+
+  /* 2 stay */
+  var S = T.stay;
+  w = sec("stay", "Where we stay in Luxembourg");
+  w.appendChild(h("p", { class: "lede", text: S.intro }));
+  var tc = h("div", { class: "twocol" });
+  var p1 = h("div", { class: "panel" }, [h("h3", { text: S.name, style: "margin-top:0" }), ul(S.facts)]);
+  var p2 = h("div", { class: "panel" }, [h("h3", { text: S.cancelTitle, style: "margin-top:0" }), ul(S.cancel), h("p", { text: S.heads }), h("h3", { text: "Still open" }), ul(S.tbc)]);
+  tc.appendChild(p1); tc.appendChild(p2); w.appendChild(tc);
+  w.appendChild(h("p", {}, [h("a", { class: "btn", href: S.link, rel: "noopener noreferrer", text: S.linkText })]));
+
+  /* 3 days */
+  w = sec("days", "Day by day in Luxembourg");
+  T.days.forEach(function (d) {
+    var whoCls = d.who === "Everyone" ? "who" : "who b";
+    var stub = h("div", { class: "stub" }, [h("span", { class: "w", text: d.dow }), h("span", { class: "n", text: d.num }, [h("small", { text: " Mar", style: "font-size:.4em;letter-spacing:.1em;text-transform:uppercase" })]), h("span", { class: whoCls, text: d.who })]);
+    var body = h("div", { class: "body" }, [h("h3", { text: d.title }), ul(d.items)]);
+    if (d.options) {
+      body.appendChild(h("ul", { class: "opts" }, d.options.map(function (o) {
+        var l = h("li", {}, [h("b", { text: o.t + ". " })]); l.appendChild(rich(o.d)); return l;
+      })));
+    }
+    body.appendChild(h("p", { class: "hint" }, [h("b", { text: "Hills: " }), d.hills]));
+    w.appendChild(h("article", { class: "day", "aria-label": d.dow + " " + d.num + " March" }, [stub, body]));
+  });
+  w.appendChild(h("div", { class: "note" }, T.dayNotes.map(function (n) { var p = h("p"); p.appendChild(rich(n)); return p; })));
+
+  /* 4 paris */
+  var P = T.paris;
+  w = sec("paris", "Paris");
+  var g = h("div", { class: "grid2" });
+  g.appendChild(h("div", { class: "panel" }, [h("h3", { text: "Trains", style: "margin-top:0" }), ul(P.trains)]));
+  g.appendChild(h("div", { class: "panel" }, [h("h3", { text: "The Louvre", style: "margin-top:0" }), ul(P.louvre)]));
+  w.appendChild(g);
+  var tb = h("table"), cap = h("caption", { class: "hint", text: "Eiffel Tower ticket prices" });
+  cap.style.cssText = "text-align:left;padding:14px 0 6px";
+  tb.appendChild(cap);
+  tb.appendChild(h("thead", {}, [h("tr", {}, P.eiffelPrices.head.map(function (x, i) { return h("th", { scope: "col", class: i ? "num" : "", text: x }); }))]));
+  tb.appendChild(h("tbody", {}, P.eiffelPrices.rows.map(function (r) {
+    return h("tr", {}, r.map(function (c, i) { return i ? h("td", { class: "num", text: c }) : h("th", { scope: "row", text: c, style: "font:inherit;font-weight:700" }); }));
+  })));
+  w.appendChild(h("div", { class: "scroll" }, [tb]));
+  w.appendChild(h("h3", { text: "The Eiffel Tower and a Seine cruise" }));
+  w.appendChild(ul(P.eiffel.concat(P.cruise)));
+
+  /* 5 vacation */
+  w = sec("vacation", "Vacation options, Sat 20 to Wed 24 Mar");
+  w.appendChild(h("p", { class: "lede", text: "Five top picks, then two alternates. Weather is the March average, not a forecast." }));
+  function card(o) {
+    var dl = h("dl");
+    [["Why it is fun", o.why], ["March weather", o.weather], ["How hilly", o.hills], ["Holy Week", o.holy], ["Watch out for", o.watch]].forEach(function (r) {
+      if (!r[1]) return;
+      dl.appendChild(h("dt", { text: r[0] })); var dd = h("dd"); dd.appendChild(rich(r[1])); dl.appendChild(dd);
+    });
+    return h("article", { class: "card " + o.kind }, [h("header", {}, [h("small", { text: o.kind === "top" ? "Top 5" : "Alternate" }), h("h3", { text: o.name })]), dl]);
+  }
+  var tops = T.options.filter(function (o) { return o.kind === "top"; }), alts = T.options.filter(function (o) { return o.kind !== "top"; });
+  w.appendChild(h("div", { class: "cards" }, tops.map(card)));
+  w.appendChild(h("p", { class: "altlabel", text: "Alternates" }));
+  w.appendChild(h("div", { class: "cards" }, alts.map(card)));
+
+  /* 6 flights */
+  w = sec("flights", "Flights");
+  if (T.flights.legs) {
+    w.appendChild(h("p", { text: T.flights.text }));
+    w.appendChild(h("div", { class: "cards" }, T.flights.legs.map(function (l) {
+      var dl = h("dl");
+      l.rows.forEach(function (r) { dl.appendChild(h("dt", { text: r[0] })); var dd = h("dd"); dd.appendChild(rich(r[1])); dl.appendChild(dd); });
+      return h("article", { class: "card top" }, [h("header", {}, [h("small", { text: l.when }), h("h3", { text: l.title })]), dl]);
+    })));
+  } else {
+    var fl = h("div", { class: "flight", text: T.flights.title });
+    fl.appendChild(h("small", { text: T.flights.text })); w.appendChild(fl);
+  }
+
+  /* 7 know */
+  var K = T.know;
+  w = sec("know", "Good to know");
+  g = h("div", { class: "grid2" });
+  g.appendChild(h("div", { class: "panel" }, [h("h3", { text: "Getting around", style: "margin-top:0" }), ul(K.transport), h("h3", { text: "Holy Week dates" }), ul(K.holy)]));
+  g.appendChild(h("div", { class: "panel" }, [h("h3", { text: "Entry rules", style: "margin-top:0" }), ul(K.entry)]));
+  w.appendChild(g);
+
+  /* 8 questionnaire */
+  var Q = T.q;
+  w = sec("questionnaire", "Tell us what you like");
+  w.appendChild(h("p", { class: "lede", text: Q.intro }));
+  var form = h("form", { id: "qform", novalidate: true, autocomplete: "off" });
+  var checkGroups = [];
+  var uid = 0;
+  function optInput(type, name, val, labelText) {
+    var id = "o" + (++uid);
+    var inp = h("input", { type: type, name: name, value: val, id: id });
+    return { inp: inp, el: h("label", { class: "opt", for: id }, [inp, h("span", { text: labelText || val })]) };
+  }
+  Q.sections.forEach(function (sc, si) {
+    var fs = h("fieldset", {}, [h("legend", { text: sc.title })]);
+    sc.fields.forEach(function (f) {
+      var box, id = "f-" + f.id;
+      if (f.type === "text" || f.type === "textarea") {
+        box = h("div", { class: "q" }, [h("label", { class: "ql", for: id, text: f.label + (f.required ? " (required)" : "") })]);
+        var el = f.type === "text" ? h("input", { type: "text", id: id, name: f.id, autocomplete: f.id === "name" ? "given-name" : "off", required: f.required ? true : false }) : h("textarea", { id: id, name: f.id });
+        box.appendChild(el);
+      } else if (f.type === "scale") {
+        box = h("fieldset", { class: "q" }, [h("legend", { text: f.label + ": " + f.lo + " (1) to " + f.hi + " (5)" })]);
+        var row = h("div", { class: "scale" });
+        for (var n = 1; n <= 5; n++) { var r = optInput("radio", f.id, String(n)); row.appendChild(r.el); }
+        box.appendChild(row);
+        box.appendChild(h("div", { class: "ends", "aria-hidden": "true" }, [h("span", { text: f.lo }), h("span", { text: f.hi })]));
+      } else {
+        box = h("fieldset", { class: "q" }, [h("legend", { text: f.label })]);
+        if (f.max) box.appendChild(h("p", { class: "hint", text: "Choose up to " + f.max + "." }));
+        var inputs = [];
+        f.options.forEach(function (o) { var r = optInput(f.type === "radio" ? "radio" : "checkbox", f.id, o); inputs.push(r.inp); box.appendChild(r.el); });
+        if (f.other) {
+          var ro = optInput("checkbox", f.id, f.other); inputs.push(ro.inp); box.appendChild(ro.el);
+          var ot = h("input", { type: "text", id: "f-" + f.id + "-other", name: f.id + "_other", "aria-label": "Other place, in words", placeholder: "Which place?" });
+          ot.style.margin = "4px 0 8px"; box.appendChild(ot);
+        }
+        if (f.max) checkGroups.push({ max: f.max, inputs: inputs });
+      }
+      fs.appendChild(box);
+    });
+    form.appendChild(fs);
+  });
+  // limit the "top 2" boxes by disabling the rest once two are ticked
+  checkGroups.forEach(function (cg) {
+    cg.inputs.forEach(function (i) {
+      i.addEventListener("change", function () {
+        var n = cg.inputs.filter(function (x) { return x.checked; }).length;
+        cg.inputs.forEach(function (x) { x.disabled = n >= cg.max && !x.checked; });
+      });
+    });
+  });
+  var err = h("div", { class: "err", role: "alert", id: "qerr" });
+  var send = h("button", { type: "button", class: "btn", id: "qsend", text: Q.send });
+  form.appendChild(err);
+  form.appendChild(h("div", { class: "actions" }, [send]));
+  w.appendChild(form);
+  var out = h("div", { id: "qout", "aria-live": "polite" });
+  w.appendChild(out);
+
+  function collect() {
+    var lines = [], obj = {}, fd = new FormData(form);
+    Q.sections.forEach(function (sc) {
+      sc.fields.forEach(function (f) {
+        var v, label = f.label;
+        if (f.type === "scale") { label = f.label + " (" + f.lo + " 1 to " + f.hi + " 5)"; v = fd.get(f.id) || ""; }
+        else if (f.type === "checks") {
+          var a = fd.getAll(f.id).map(function (x) {
+            if (f.other && x === f.other) { var t = (fd.get(f.id + "_other") || "").trim(); return t ? f.other + ": " + t : f.other; }
+            return x;
+          });
+          v = a.join(", ");
+        } else v = (fd.get(f.id) || "").toString().trim();
+        obj[label] = v;
+        lines.push(label + "\n  " + (v || "(no answer)"));
+      });
+    });
+    return { text: "Trip answers from " + (obj["Your first name"] || "?") + "\n\n" + lines.join("\n\n"), data: obj };
+  }
+
+  function say(node) { out.textContent = ""; if (node) out.appendChild(node); }
+
+  send.addEventListener("click", function () {
+    err.textContent = "";
+    var nm = document.getElementById("f-name");
+    if (!nm.value.trim()) { err.textContent = "Please add your first name first."; nm.focus(); return; }
+    var res = collect();
+    send.disabled = true; send.textContent = "Sending...";
+    var ctl = new AbortController(), timer = setTimeout(function () { ctl.abort(); }, 6000);
+    fetch("https://ntfy.sh/kbt049t2dfg59edee01cfifw6qsbvlqr", { method: "POST", body: JSON.stringify({ answers: res.data, sent: new Date().toISOString() }), signal: ctl.signal })
+      .then(function (r) { if (!r.ok) throw new Error("bad status"); return true; })
+      .then(function () {
+        form.hidden = true;
+        var again = h("button", { type: "button", class: "btn alt", text: Q.next });
+        again.addEventListener("click", function () { form.reset(); form.hidden = false; checkGroups.forEach(function (cg) { cg.inputs.forEach(function (x) { x.disabled = false; }); }); say(null); nm.focus(); });
+        var okbox = h("div", { class: "ok", role: "status", tabindex: "-1" }, [h("p", { text: Q.thanks, style: "margin:0 0 12px" })]);
+        out.textContent = ""; out.appendChild(okbox);
+        out.appendChild(h("p", {}, [again]));
+        okbox.focus();
+      })
+      .catch(function () {
+        var pre = h("pre", { id: "qtext", tabindex: "0", text: res.text });
+        var status = h("p", { class: "status", role: "status" });
+        var copy = h("button", { type: "button", class: "btn", text: "Copy my answers" });
+        copy.addEventListener("click", function () {
+          function done(ok) { status.textContent = ok ? "Copied. Now paste it into a text or email to Kevin." : "Could not copy. Press and hold the text above to select it, then copy."; }
+          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(res.text).then(function () { done(true); }, function () { legacy(); });
+          else legacy();
+          function legacy() {
+            try { var r = document.createRange(); r.selectNodeContents(pre); var s = getSelection(); s.removeAllRanges(); s.addRange(r); done(document.execCommand("copy")); } catch (e) { done(false); }
+          }
+        });
+        var acts = h("div", { class: "actions" }, [copy]);
+        if (navigator.share) {
+          var sh = h("button", { type: "button", class: "btn alt", text: "Share" });
+          sh.addEventListener("click", function () {
+            navigator.share({ title: "Trip answers", text: res.text }).then(function () { status.textContent = "Shared."; }, function (e) { if (e && e.name !== "AbortError") status.textContent = "Could not share. Use Copy instead."; });
+          });
+          acts.appendChild(sh);
+        }
+        var box = h("div", { class: "result", role: "group", "aria-labelledby": "qfail", tabindex: "-1" }, [h("h3", { id: "qfail", text: Q.failTitle }), h("p", { text: Q.failText }), pre, acts, status]);
+        out.textContent = ""; out.appendChild(box); box.focus();
+        send.disabled = false; send.textContent = Q.send;
+      })
+      .then(function () { clearTimeout(timer); send.disabled = false; send.textContent = Q.send; });
+  });
+
+  /* jump nav */
+  var jump = document.getElementById("jump");
+  [["glance", "Glance"], ["stay", "Stay"], ["days", "Days"], ["paris", "Paris"], ["vacation", "Vacation"], ["flights", "Flights"], ["know", "Good to know"], ["questionnaire", "Questionnaire"]].forEach(function (x) {
+    jump.appendChild(h("li", {}, [h("a", { href: "#" + x[0], target: "_self", text: x[1] })]));
+  });
+})();
+</script>
+</body>
+</html>
